@@ -1,0 +1,16 @@
+{
+  "name": "Registro de Sacos",
+  "short_name": "Sacos",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#EB2D4A",
+  "theme_color": "#16a085",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "coco.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
